@@ -1,5 +1,5 @@
-# Customer Review Sentiment Analyzer frontend
+# Movie review sentiment
 
-This React/Vite frontend sends review text to FastAPI and displays the predicted sentiment.
+Start the API using the [project instructions](../README.md). From this folder use Node 22.12+ and run `npm ci`, then `npm run dev -- --host localhost --port 5173 --strictPort`.
 
-Follow the [root setup instructions](../README.md#run-locally). Run `npm run build` here to build the frontend.
+The React client calls the API on `http://127.0.0.1:8000`. Set `VITE_API_URL` before starting Vite to use a different API origin. Run `npm run lint` and `npm run build` before publishing.
